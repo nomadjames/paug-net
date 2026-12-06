@@ -5,6 +5,12 @@ import matter from "gray-matter";
 const eventsDirectory = path.join(process.cwd(), "content/events");
 const postsDirectory = path.join(process.cwd(), "content/posts");
 
+// Front matter dates may be unquoted (e.g. written by the CMS), which the
+// YAML parser turns into Date objects. Keep them as YYYY-MM-DD strings.
+function toDateString(value: unknown): string {
+  return value instanceof Date ? value.toISOString().slice(0, 10) : String(value);
+}
+
 export interface EventData {
   slug: string;
   title: string;
@@ -37,7 +43,7 @@ export function getAllEvents(): EventData[] {
       return {
         slug,
         title: data.title,
-        date: data.date,
+        date: toDateString(data.date),
         time: data.time,
         location: data.location,
         description: data.description,
@@ -75,7 +81,7 @@ export function getAllPosts(): PostData[] {
       return {
         slug,
         title: data.title,
-        date: data.date,
+        date: toDateString(data.date),
         author: data.author || "PAUG",
         excerpt: data.excerpt || "",
         content,

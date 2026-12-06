@@ -1,0 +1,72 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: events
+    label: Events
+    type: collection
+    path: content/events
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, upcoming]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: time
+        label: Time
+        type: string
+        description: "e.g. 9:00 PM or 2:00 PM - 5:00 PM"
+      - name: location
+        label: Location
+        type: string
+      - name: description
+        label: Short summary (shown on the Events list and home page)
+        type: text
+      - name: upcoming
+        label: Upcoming (turn off after the event happens)
+        type: boolean
+        default: true
+      - name: body
+        label: Full details (add a flyer with the image button)
+        type: rich-text
+        options:
+          format: markdown
+
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: content/posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, author]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: author
+        label: Author
+        type: string
+      - name: excerpt
+        label: Short summary (shown on the Blog list)
+        type: text
+      - name: body
+        label: Post
+        type: rich-text
+        options:
+          format: markdown
