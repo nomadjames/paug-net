@@ -12,10 +12,10 @@ upcoming: true
 Our last meetup of the year is a night-time hangout in the week between Christmas and New Year's. We're holding it at COLLAPSE, a new venue in East Liberty with a good PA. A few group members are part of the COLLAPSE crew.
 
 ## Play your music
-We'll have open time slots for short sets of original music you made in Ableton Live. To play, [contact us](/contact). We'll post the signup link closer to the date.
+We'll have open time slots for short sets of original music you made in Ableton Live. If you'd like to play, [contact us](/contact) so we know how many people plan to perform.
 
 ## Try Live 13
 A station will run the new Live 13, so you can try features like the drum sequencer.
 
 ## RSVP
-The event is free. RSVP through the COLLAPSE website. The address isn't public; you'll get it after you sign up.
+The meetup is free, but you have to sign up to get the address and directions: [collapsepgh.com/Ableton](https://collapsepgh.com/Ableton/). This signup is to attend, not to perform.
