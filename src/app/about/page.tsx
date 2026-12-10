@@ -12,8 +12,8 @@ export default function AboutPage() {
         <h1 className="section-header section-header--yellow">About PAUG</h1>
         <div className="about-text">
           <p>
-            The Pittsburgh Ableton User Group (PAUG) was founded in 2026 by
-            three producers who were tired of making music alone. The idea was
+            The Pittsburgh Ableton User Group (PAUG) was founded in 2014 by
+            nomadjames because he was tired of making music alone. The idea was
             simple: get people in a room, open their laptops, and learn from
             each other.
           </p>
