@@ -7,7 +7,7 @@ export default function Nav() {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="nav">
+    <nav className="nav" aria-label="Main" onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))setOpen(false)}} onKeyDown={e=>{if(open && e.key==="Escape"){setOpen(false);e.currentTarget.querySelector("button")?.focus()}}}>
       <div className="nav-inner">
         <Link href="/" className="nav-logo">
           PAUG_
@@ -15,11 +15,11 @@ export default function Nav() {
         <button
           className="nav-toggle"
           onClick={() => setOpen(!open)}
-          aria-label="Toggle navigation"
+          aria-label="Toggle navigation" aria-expanded={open} aria-controls="nav-links"
         >
           {open ? "X" : "///"}
         </button>
-        <ul className={`nav-links ${open ? "open" : ""}`}>
+        <ul id="nav-links" className={`nav-links ${open ? "open" : ""}`}>
           <li>
             <Link href="/events" onClick={() => setOpen(false)}>
               Events

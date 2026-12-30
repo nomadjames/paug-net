@@ -19,6 +19,7 @@ export interface EventData {
   location: string;
   description: string;
   upcoming: boolean;
+  recap?: string;
   content: string;
 }
 
@@ -28,6 +29,7 @@ export interface PostData {
   date: string;
   author: string;
   excerpt: string;
+  gallery?: string;
   content: string;
 }
 
@@ -48,6 +50,7 @@ export function getAllEvents(): EventData[] {
         location: data.location,
         description: data.description,
         upcoming: data.upcoming,
+        recap: data.recap,
         content,
       } as EventData;
     });
@@ -84,6 +87,7 @@ export function getAllPosts(): PostData[] {
         date: toDateString(data.date),
         author: data.author || "PAUG",
         excerpt: data.excerpt || "",
+        gallery: data.gallery,
         content,
       } as PostData;
     });

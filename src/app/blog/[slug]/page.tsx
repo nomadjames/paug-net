@@ -1,3 +1,4 @@
+import Recap from "../Recap";
 import Link from "next/link";
 import { getAllPosts, getPostBySlug } from "@/lib/content";
 import { markdownToHtml } from "@/lib/markdown";
@@ -30,6 +31,7 @@ export default async function PostPage({
 
   const contentHtml = await markdownToHtml(post.content);
 
+  if (post.gallery) return <Recap post={post} html={contentHtml} />;
   return (
     <div className="container">
       <section className="page-section">

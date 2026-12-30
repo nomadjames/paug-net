@@ -6,7 +6,8 @@ export const metadata = {
 };
 
 export default function BlogPage() {
-  const posts = getAllPosts();
+  const all = getAllPosts();
+  const posts = all.filter(p => all.length === 1 || p.slug !== "2026-03-31-coming-soon");
 
   return (
     <div className="container">
@@ -19,6 +20,7 @@ export default function BlogPage() {
 
         {posts.map((post) => (
           <div key={post.slug} className="card">
+            {post.gallery && <Link href={`/blog/${post.slug}`}><img alt={post.title} src={`/${post.gallery}/687.jpg`} style={{width:"100%",aspectRatio:"2.6",objectFit:"cover",marginBottom:16}} /></Link>}
             <h3>
               <Link href={`/blog/${post.slug}`}>{post.title}</Link>
             </h3>

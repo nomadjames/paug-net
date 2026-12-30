@@ -53,6 +53,7 @@ export default function EventsPage() {
               {event.date} // {event.time} // {event.location}
             </div>
             <p>{event.description}</p>
+            {event.recap && <Link href={event.recap} className="card-link">Photos, videos and recap &rarr;</Link>}
           </div>
         ))}
       </section>
