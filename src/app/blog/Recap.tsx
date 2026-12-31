@@ -44,7 +44,7 @@ export default function Recap({post,html}:{post:PostData,html:string}) {
  <div className={s.clips}>{items.map((v,k)=>v[2]?tile(v,k):null)}</div>
  <h2>Inside Collapse</h2>
  <div className={s.photos}>{items.map((v,k)=>k>2&&!v[2]?tile(v,k):null)}</div>
- <footer><Link href="/contact">Join PAUG →</Link><small>Recap based on James Dishman’s notes, with AI assistance.</small></footer>
+ <footer><Link href="/contact">Join PAUG →</Link></footer>
  <dialog ref={modal} aria-label="Meetup gallery" aria-describedby="current-shot"
    onClose={()=>{modal.current?.querySelector("video")?.pause();set(0);opener.current?.focus({preventScroll:true})}}
    onKeyDown={e=>{
